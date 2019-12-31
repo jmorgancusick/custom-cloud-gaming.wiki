@@ -49,4 +49,4 @@ Setting breakpad minidump AppID = 346110
 ~~~
 
 Solution:
-**IGNORE**
+**IGNORE** (see this [link](https://github.com/FezVrasta/ark-server-tools/issues/677))
