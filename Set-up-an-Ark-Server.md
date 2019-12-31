@@ -49,4 +49,4 @@ Setting breakpad minidump AppID = 346110
 ~~~
 
 Solution:
-*idk yet
+**IGNORE**
