@@ -27,7 +27,7 @@ Then run
 sudo systemctl daemon-reload
 sudo systemctl enable minecraft
 sudo systemctl start minecraft
-sudo systemctl status minecraft
+sudo systemctl status minecraft -l
 ~~~
 
 Don't forget to agree to eula.txt file
